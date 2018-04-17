@@ -1,4 +1,6 @@
-Welcome to the FileDiff wiki!
+# FileDiff
+
+Diff tool
 
 
-![](https://github.com/jonashertzman/test/blob/master/Untitled.png)
+![](https://github.com/jonashertzman/FileDiff/blob/master/docs/Untitled.png)
